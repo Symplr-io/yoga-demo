@@ -34,8 +34,8 @@ Open **[symplr.io/demo/yoga](https://symplr.io/demo/yoga)** (Cmd/Ctrl-click for 
 
 1. The page opens on the app's Blueprint, the map of its screens in Symplr.io. Click a screen to see what is on it.
 2. Press **Run** to use the app itself.
-3. On the log-in screen, type `demo@symplr.io` and any password, then tap **Log In**. The design's log-in
-   only leads on to Home: it checks no account.
+3. Tap **I already have an account**, type `demo@symplr.io` and any password, then tap **Log In**.
+   The design's log-in only leads on to Home: it checks no account.
 
 Browse the class library, open a class, and look at the streak calendar and the profile.
 **Build your own with Symplr** gives you a copy of the app to change, once you sign up.
